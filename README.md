@@ -125,14 +125,14 @@ A stronger brake looks better in LOO-CV, but the public and the private score bo
 * Measuring stones with SAM agreed with the lab data (r = 0.87 for stones of 8 mm or more) but did not help the model.
 * Every number is from a single run per setting, with no repeated seeds.
 
-## Kaggle notebooks
+## Code
 
-* Final submission, seat 1 (private 42.05): [dinov2-aug5x-tta4x-yellow-flip](https://www.kaggle.com/code/lovephet/soil-grain-size-xxx?scriptVersionId=373935090)
-* Seat 2 (alpha 3500, private 45.40): [submit_aug_alpha 3500](https://www.kaggle.com/code/lovephet/soil-grain-size-2?scriptVersionId=374722952)
-* Control (original photos, alpha 200): [v4 original photos alpha200](https://www.kaggle.com/code/lovephet/soil-grain-size-2?scriptVersionId=374834207)
-* v4 (predict d50 and shift the curve): [v4_dinov2s_d50shift_ridge1000](https://www.kaggle.com/code/lovephet/soil-grain-size-1?scriptVersionId=372988848)
+The experiments ran in private Kaggle notebooks (one notebook per stage, with many saved versions). They depend on
+intermediate private datasets built from the competition data (for example resized tiles), so they are not published here.
+The sections "Final approach" and "Results" are the record of what was done.
 
-Not in this repository: the competition data (not redistributed; under the competition rules it is for non-commercial use) and model weights (DINOv2-small is downloaded from Hugging Face).
+Not in this repository: the code, the competition data (not redistributed; under the competition rules it is for
+non-commercial use) and model weights (DINOv2-small is downloaded from Hugging Face).
 
 ## AI assistance
 
